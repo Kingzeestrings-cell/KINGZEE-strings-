@@ -1,0 +1,2 @@
+# KINGZEE-strings-
+&lt;div id="piano-container">   &lt;div class="string" data-note="C4">&lt;/div>   &lt;div class="string" data-note="E4">&lt;/div>   &lt;div class="string" data-note="G4">&lt;/div>      &lt;div class="chord-pads">     &lt;button class="chord" data-notes='["C4", "E4", "G4"]'>C Major&lt;/button>     &lt;button class="chord" data-notes='["G4", "B4", "D5"]'>G Major&lt;/button> &lt;/div> 
